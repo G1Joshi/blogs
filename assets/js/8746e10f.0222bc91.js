@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkblogs=self.webpackChunkblogs||[]).push([[839],{6269:s=>{s.exports=JSON.parse('{"label":"vcs","permalink":"/blogs/git/tags/vcs","allTagsPath":"/blogs/git/tags","count":1}')}}]);
