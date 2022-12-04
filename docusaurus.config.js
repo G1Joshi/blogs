@@ -35,6 +35,21 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-blog',
+      {
+        id: 'git',
+        path: 'git',
+        routeBasePath: 'git',
+        postsPerPage: 'ALL',
+        blogSidebarCount: 'ALL',
+        blogSidebarTitle: 'All Posts',
+        showReadingTime: true,
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -55,6 +70,15 @@ const config = {
       footer: {
         style: 'dark',
         links: [
+          {
+            title: 'Blogs',
+            items: [
+              {
+                label: 'Git',
+                to: 'git',
+              },
+            ],
+          },
           {
             title: 'Social',
             items: [

@@ -3,7 +3,19 @@ import clsx from 'clsx'
 import React from 'react'
 import styles from './styles.module.css'
 
-const FeatureList = []
+const FeatureList = [
+  {
+    title: 'Git',
+    Svg: require('@site/static/img/git.svg').default,
+    description: (
+      <>
+        Git is a distributed version control system. It is designed to handle
+        everything from small to very large projects with speed and efficiency.
+      </>
+    ),
+    link: 'git',
+  },
+]
 
 function Feature({ Svg, title, description, link }) {
   return (
