@@ -1,15 +1,28 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
 :root {
-  --ifm-color-primary-darkest: #004499;
-  --ifm-color-primary-darker: #1155aa;
-  --ifm-color-primary-dark: #2266bb;
   --ifm-color-primary: #3377cc;
-  --ifm-color-primary-light: #4488dd;
-  --ifm-color-primary-lighter: #5599ee;
-  --ifm-color-primary-lightest: #66aaff;
+  --ifm-color-primary-dark: #2e6bb8;
+  --ifm-color-primary-darker: #2b65ad;
+  --ifm-color-primary-darkest: #24538f;
+  --ifm-color-primary-light: #4785d1;
+  --ifm-color-primary-lighter: #528bd4;
+  --ifm-color-primary-lightest: #70a0db;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(51, 119, 204, 0.1);
 }
 
 [data-theme='dark'] {
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #659fe6;
+  --ifm-color-primary-dark: #5b8fcf;
+  --ifm-color-primary-darker: #5687c3;
+  --ifm-color-primary-darkest: #476fa1;
+  --ifm-color-primary-light: #74a9e8;
+  --ifm-color-primary-lighter: #7cadea;
+  --ifm-color-primary-lightest: #93bcee;
+  --docusaurus-highlighted-code-line-bg: rgba(101, 159, 230, 0.2);
 }
